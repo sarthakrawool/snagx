@@ -91,6 +91,9 @@
     return d + "d ago";
   }
 
+  var TINTS = ["t-peach", "t-blue", "t-lilac"];
+  var TILE_ICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="M6 11l6 6 6-6"/></svg>';
+
   function renderRecent(items) {
     recentUl.innerHTML = "";
     if (!items || !items.length) {
@@ -103,15 +106,23 @@
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
       var li = document.createElement("li");
+      li.className = "tile " + TINTS[i % TINTS.length];
+      var ic = document.createElement("span");
+      ic.className = "tile-ic";
+      ic.innerHTML = TILE_ICON;
+      var meta = document.createElement("div");
+      meta.className = "tile-meta";
       var nm = document.createElement("span");
-      nm.className = "fn";
+      nm.className = "tile-name";
       nm.textContent = baseName(it.filename);
       nm.title = baseName(it.filename);
       var tm = document.createElement("span");
-      tm.className = "tm";
+      tm.className = "tile-time";
       tm.textContent = relTime(it.startTime);
-      li.appendChild(nm);
-      li.appendChild(tm);
+      meta.appendChild(nm);
+      meta.appendChild(tm);
+      li.appendChild(ic);
+      li.appendChild(meta);
       recentUl.appendChild(li);
     }
   }

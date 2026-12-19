@@ -10,21 +10,24 @@
     <header class="hero">
       <img class="logo" src="icons/icon128.png" alt="SnagX">
       <div class="titles">
+        <div class="eyebrow">Video downloader for X</div>
         <div class="name-row">
-          <span class="name">SnagX</span>
+          <h1 class="name">SnagX</h1>
           <span class="ver" id="ver">v1.0.0</span>
         </div>
-        <div class="tag">Snag videos from X in one click</div>
       </div>
     </header>
 
-    <section class="status">
+    <section class="card status">
       <span class="dot"></span>
-      <span>Active on <strong>x.com</strong> — open any post with a video, hit the <span class="kbd">↓</span> button in its action bar.</span>
+      <div class="status-text">
+        <div class="status-title">Ready on <strong>x.com</strong></div>
+        <div class="status-sub">Open any post with a video and tap the <span class="pill-arrow">↓</span> button in its action bar.</div>
+      </div>
     </section>
 
     <section class="card">
-      <div class="label">Default quality</div>
+      <div class="card-title">Default quality</div>
       <div class="seg" id="seg">
         <button type="button" data-q="ask" class="on">Ask</button>
         <button type="button" data-q="best">Best</button>
@@ -36,11 +39,11 @@
     </section>
 
     <section class="card">
-      <div class="label">Recent downloads</div>
+      <div class="card-title">Recent downloads</div>
       <ul class="recent" id="recent">
         <li class="empty">Nothing yet — snag your first video.</li>
       </ul>
-      <button type="button" class="ghost" id="openFolder">Open Downloads folder</button>
+      <button type="button" class="primary" id="openFolder">Open Downloads folder</button>
     </section>
 
     <footer>
