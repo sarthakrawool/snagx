@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SnagX</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <img class="logo" src="icons/icon128.png" alt="SnagX">
+      <div class="titles">
+        <div class="name-row">
+          <span class="name">SnagX</span>
+          <span class="ver" id="ver">v1.0.0</span>
+        </div>
+        <div class="tag">Snag videos from X in one click</div>
+      </div>
+    </header>
+
+    <section class="status">
+      <span class="dot"></span>
+      <span>Active on <strong>x.com</strong> — open any post with a video, hit the <span class="kbd">↓</span> button in its action bar.</span>
+    </section>
+
+    <section class="card">
+      <div class="label">Default quality</div>
+      <div class="seg" id="seg">
+        <button type="button" data-q="ask" class="on">Ask</button>
+        <button type="button" data-q="best">Best</button>
+        <button type="button" data-q="720p">720p</button>
+        <button type="button" data-q="480p">480p</button>
+        <button type="button" data-q="320p">320p</button>
+      </div>
+      <p class="hint" id="hint">Shows a menu with every quality.</p>
+    </section>
+
+    <section class="card">
+      <div class="label">Recent downloads</div>
+      <ul class="recent" id="recent">
+        <li class="empty">Nothing yet — snag your first video.</li>
+      </ul>
+      <button type="button" class="ghost" id="openFolder">Open Downloads folder</button>
+    </section>
+
+    <footer>
+      <span>Free &amp; open source · MIT</span>
+      <a id="repo" href="https://github.com/sarthakrawool/snagx" target="_blank" rel="noopener">GitHub ↗</a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
