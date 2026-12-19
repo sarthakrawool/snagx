@@ -25,6 +25,21 @@ Search → **Settings…** → **Extensions** → **Load an unpacked extension**
 
 `chrome://extensions` → enable **Developer mode** → **Load unpacked** → select this folder.
 
+### Or let your agent install it
+
+Paste this prompt into your coding agent (Claude Code, Codex, OpenCode, Cursor…):
+
+```text
+Install the SnagX browser extension from https://github.com/sarthakrawool/snagx for me.
+
+1. Clone the repo to ~/Documents/Programming/snagx.
+2. Load it as an unpacked extension:
+   - Search browser (macOS): open Settings → Extensions → "Load an unpacked extension" → Choose… → select the cloned folder, click "Add Extension", then quit and reopen Search once so it picks up the new scripts.
+   - Chrome / Edge / Brave / Arc: open chrome://extensions, enable Developer mode, click "Load unpacked" and select the cloned folder.
+3. Verify it works: open a post with a video on x.com and confirm a ↓ button appears in the post's action bar, then tell me how to use it.
+Keep the cloned folder where it is — the browser loads the extension from it. Don't change any code unless the install fails.
+```
+
 ## Usage
 
 1. Open x.com and find a post with a video.
